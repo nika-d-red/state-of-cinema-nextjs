@@ -18,7 +18,7 @@ interface HudProps {
   onJump: (station: number) => void;
 }
 
-const REPO_URL = 'https://github.com/captain-d-red/state-of-cinema-nextjs';
+const REPO_URL = 'https://github.com/nika-d-red/state-of-cinema-nextjs';
 
 /** Splits a line into letters that rise in one after another, the way the labels arrive. */
 function Letters({ text, delay = 0 }: { text: string; delay?: number }) {
